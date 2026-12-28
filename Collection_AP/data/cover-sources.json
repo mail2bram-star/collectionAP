@@ -1,0 +1,42 @@
+{
+  "tibet": [
+    "https://cdn001.tintin.com/public/tintin/img/static/tintin-au-tibet/tintin-au-tibet-cover-fr.jpg",
+    "https://www.tintin.com/fr/albums/tintin-au-tibet",
+    "Hergé / Tintinimaginatio - Casterman"
+  ],
+  "bijoux": [
+    "https://cdn001.tintin.com/public/tintin/img/static/les-bijoux-de-la-castafiore/les-bijoux-de-la-castafiore-fr.jpg",
+    "https://www.tintin.com/fr/albums/les-bijoux-de-la-castafiore",
+    "Hergé / Tintinimaginatio - Casterman"
+  ],
+  "714": [
+    "https://cdn001.tintin.com/public/tintin/img/static/vol-714-pour-sydney/vol-714-pour-sydney-fr.jpg",
+    "https://www.tintin.com/fr/albums/vol-714-pour-sydney",
+    "Hergé / Tintinimaginatio - Casterman"
+  ],
+  "picaros": [
+    "https://cdn001.tintin.com/public/tintin/img/static/tintin-et-les-picaros/tintin-et-les-picaros-fr.jpg",
+    "https://www.tintin.com/fr/albums/tintin-et-les-picaros",
+    "Hergé / Tintinimaginatio - Casterman"
+  ],
+  "corto": [
+    "https://www.bedetheque.com/media/Couvertures/Couv_18135.jpg",
+    "https://www.bedetheque.com/BD-Corto-Maltese-Tome-1-La-ballade-de-la-mer-salee-18135.html",
+    "Hugo Pratt / Casterman - vignette Bédéthèque"
+  ],
+  "blacksad": [
+    "https://bdi.dlpdomain.com/album/9782205049657/couv/M650x866/blacksad-tome-1-quelque-part-entre-les-ombres.jpg",
+    "https://www.dargaud.com/bd/blacksad/blacksad/blacksad-tome-1-quelque-part-entre-les-ombres-bda5014920",
+    "Juan Diaz Canales, Juanjo Guarnido / Dargaud"
+  ],
+  "philemon": [
+    "https://bdi.dlpdomain.com/album/9782205055054/couv/M650x868/philemon-tome-2-philemon-et-le-naufrage-du.jpg",
+    "https://www.dargaud.com/bd/philemon/philemon/philemon-tome-2-le-naufrage-du-bda5020140",
+    "Fred / Dargaud"
+  ],
+  "chaminou": [
+    "https://bdi.dlpdomain.com/album/9782873930622-couv-M700x1200.jpg",
+    "https://www.dupuis.com/chaminou-et-le-khrompire-1964/bd/chaminou-et-le-khrompire-1964-chaminou-et-le-khrompire/60917",
+    "Raymond Macherot / Dupuis - Niffle"
+  ]
+}
